@@ -6,7 +6,7 @@ I’m [Debsurya De](https://debsurya-de.github.io/). I use **PaperLab**, my AI r
 
 ## Detection and Recovery in Spiked Wigner Matrices with Inhomogeneous Noise
 
-[Read the paper](papers/spiked-wigner-v1.pdf) · Version 1 · December 30, 2026 · 89 pages
+[Read the paper](papers/spiked-wigner-v1.pdf) · [Hexagon](https://hexagonmath.org/2612.12769v1) · Version 1 · December 30, 2026 · 89 pages
 
 When the noise level varies across entries of a matrix, what determines whether a hidden signal can be detected or recovered? The draft studies how the answer depends on the signal distribution and the pattern of noise. It also examines how much an estimator can gain at the spectral threshold.
 
@@ -24,7 +24,7 @@ Debsurya De proposed the question. ChatGPT prepared the research brief. AI agent
 
 Please cite the version you use and retain the attribution in the manuscript. Each paper’s first page and Appendix A describe the human and AI contributions in detail.
 
-- De, Debsurya. *Detection and Recovery in Spiked Wigner Matrices with Inhomogeneous Noise*. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/spiked-wigner-v1.pdf)
+- De, Debsurya. *Detection and Recovery in Spiked Wigner Matrices with Inhomogeneous Noise*. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/spiked-wigner-v1.pdf) · [Hexagon 2612.12769v1](https://hexagonmath.org/2612.12769v1)
 - *Does one more observation help optimally tuned Lasso?* Question proposed by Debsurya De. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/optimally-tuned-lasso-v1.pdf) · [Hexagon 2612.12726v1](https://hexagonmath.org/2612.12726v1)
 
 [BibTeX entries](papers.bib) · [SHA-256 checksums](SHA256SUMS)
