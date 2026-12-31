@@ -14,7 +14,7 @@ The manuscript lists Debsurya De as author and discloses that AI generated most 
 
 ## Does one more observation help optimally tuned Lasso?
 
-[Read the paper](papers/optimally-tuned-lasso-v1.pdf) · Version 1 · December 30, 2026 · 50 pages
+[Read the paper](papers/optimally-tuned-lasso-v1.pdf) · [Hexagon](https://hexagonmath.org/2612.12726v1) · Version 1 · December 30, 2026 · 50 pages
 
 If the penalty is chosen optimally at each sample size, does one additional observation lower the expected prediction risk? The draft studies eventual improvement for fixed-dimensional Gaussian designs and gives examples where risk can increase at smaller sample sizes.
 
@@ -25,7 +25,7 @@ Debsurya De proposed the question. ChatGPT prepared the research brief. AI agent
 Please cite the version you use and retain the attribution in the manuscript. Each paper’s first page and Appendix A describe the human and AI contributions in detail.
 
 - De, Debsurya. *Detection and Recovery in Spiked Wigner Matrices with Inhomogeneous Noise*. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/spiked-wigner-v1.pdf)
-- *Does one more observation help optimally tuned Lasso?* Question proposed by Debsurya De. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/optimally-tuned-lasso-v1.pdf)
+- *Does one more observation help optimally tuned Lasso?* Question proposed by Debsurya De. PaperLab research draft, version 1, December 30, 2026. [PDF](https://debsurya-de.github.io/paperlab/optimally-tuned-lasso-v1.pdf) · [Hexagon 2612.12726v1](https://hexagonmath.org/2612.12726v1)
 
 [BibTeX entries](papers.bib) · [SHA-256 checksums](SHA256SUMS)
 
