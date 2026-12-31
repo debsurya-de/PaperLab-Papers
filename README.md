@@ -2,7 +2,7 @@
 
 I’m [Debsurya De](https://debsurya-de.github.io/). I use **PaperLab**, my AI research workflow, to explore mathematical questions. I selected the problems and directed both investigations. AI agents developed the arguments, wrote the manuscripts and reviewed the drafts.
 
-> **Human verification is underway.** Both papers are preliminary and may contain errors. The Lean checks described in the manuscripts cover selected steps. A full human check of the results and proofs is still in progress.
+> **Human verification of the results and proofs is underway.**
 
 ## Detection and Recovery in Spiked Wigner Matrices with Inhomogeneous Noise
 
@@ -29,4 +29,4 @@ Please cite the version you use and retain the attribution in the manuscript. Ea
 
 [BibTeX entries](papers.bib) · [SHA-256 checksums](SHA256SUMS)
 
-If you find an error or a missing reference, please [open an issue](https://github.com/debsurya-de/PaperLab-Papers/issues) with the paper title, version and page or theorem number.
+I welcome [feedback](https://github.com/debsurya-de/PaperLab-Papers/issues) on either paper. Please include the title, version and page or theorem number.
